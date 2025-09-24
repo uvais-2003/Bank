@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+<style>
+    .heading{
+        text-align: center;
+        background-color: rgba(0, 0, 0, 0.404);
+        color: white;
+        font-weight: bold;
+        height: 140px;
+        padding-top: 20px;
+    }
+    .content{
+        /* background-image: url(https://png.pngtree.com/thumb_back/fh260/background/20230723/pngtree-d-render-of-credit-or-debit-card-concept-with-online-payment-image_3767294.jpg); */
+        background-image: url(https://img.freepik.com/premium-photo/stacks-gold-money-coin-with-bank-book-calculator-black-background_35652-2451.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        height: 800px;
+        color: white;
+    }
+    .container{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        padding-top: 30px;
+        padding-left: 100px;
+    
+    }
+    input{
+        border: 3px ;
+        border-radius: 5px;
+        box-shadow: 0 8px 14px black;
+        width: 400px;
+        height: 40px;
+        color: rgb(28, 25, 25);
+        margin-left: 80px;
+        margin-top: 20px;
+        background-color: white;
+    }
+    button{
+        background-color:black;
+        border: 5px;
+        border-radius: 10px;
+        width: 150px;
+        height: 40px;
+        cursor: pointer;
+        text-align: center;
+        margin-left: 200px;
+        margin-top: 20px;
+    }
+    button:hover{
+        background-color: gold;
+    }
+    .indepo{
+        border: 3px solid white;
+        height: 350px;
+        width: 600px;
+        padding-top: 30px;
+        background-color: rgba(255, 255, 255, 0.163);
+    }
+    .inwith{
+        border: 3px solid white;
+        height: 350px;
+        width: 600px;
+        padding-top: 30px;
+        background-color: rgba(255, 255, 255, 0.249);
+    }
+</style>
+<body>
+   
+
+<nav class="bg-blue-300 ">
+  <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+  <a href="https://flowbite.com/" class="flex items-center space-x-3 rtl:space-x-reverse">
+      <img src="https://bank-app-new-lc.netlify.app/images/bank.png" style="height: 70px;width: 70px;" class="h-8" alt="bank Logo" />
+      <span class="self-center text-2xl font-semibold whitespace-nowrap dark:text-white">Indo Bank</span>
+  </a>
+  <div class="flex md:order-2 space-x-3 md:space-x-0 rtl:space-x-reverse">
+      <button onclick="logout()" type="button" class="text-white bg-red-700 hover:bg-red-500 focus:ring-4 focus:outline-none  font-medium rounded-lg text-sm px-4 py-2 text-center" style="cursor:pointer;">Logout</button>
+      <button data-collapse-toggle="navbar-cta" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-500 rounded-lg md:hidden hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-200 dark:text-gray-400 dark:hover:bg-gray-700 dark:focus:ring-gray-600" aria-controls="navbar-cta" aria-expanded="false">
+        <span class="sr-only">Open main menu</span>
+        <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 14">
+            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M1 1h15M1 7h15M1 13h15"/>
+        </svg>
+    </button>
+  </div>
+  <div class="items-center justify-between hidden w-full md:flex md:w-auto md:order-1" id="navbar-cta">
+    <ul class="flex flex-col font-medium p-4 md:p-0 mt-4 text-lg  rounded-lg  md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 ">
+      <li>
+        <a href="#" class="block py-2 px-3 md:p-0 text-white  rounded-sm md:bg-transparent " >Home</a>
+      </li>
+      <li>
+        <a href="#" class="block py-2 px-3 md:p-0 text-white rounded-sm  md:bg-transparent ">About</a>
+      </li>
+      <li>
+        <a href="#" class="block py-2 px-3 md:p-0 text-white rounded-sm  md:bg-transparent ">Services</a>
+      </li>
+      <li>
+        <a href="#" class="block py-2 px-3 md:p-0 text-white rounded-sm md:bg-transparent ">Contact</a>
+      </li>
+    </ul>
+  </div>
+  </div>
+</nav>
+<div class="content">
+ <div class="heading">
+    <h1 style="font-size: xx-large;">Welcome User</h1>
+    <h2 style="font-size: x-large;">Online Banking Services</h2>
+ </div>
+<div class="container">
+    <div class="col1">
+    <h2 style="font-size:40px; font-weight: 600; padding-left: 220px;">Deposit</h2>
+    <div class="indepo">
+        <input id="depamnt" type="text" placeholder="Enter Your Amount"> <br>
+        <input id="depacno" type="text" placeholder="Enter Your Account Number"> <br>
+        <button onclick="deposit()">Deposit</button>
+        <div style="padding-left: 170px ;color: rgb(18, 221, 18);font-size: large; font-weight: bold; padding-top: 20px;" id="newdata">
+
+        </div>
+    </div>
+    </div>
+    <div class="col2">
+    <h2 style="font-size: 40px; font-weight: 600;padding-left: 220px;">Withdraw</h2>
+    <div class="inwith">
+        <input id="withamnt" type="text" placeholder="Enter Your Amount"> <br>
+        <input id="withacno" type="text" placeholder="Enter Your Account Number"> <br>
+        <button onclick="withdraw()">Withdraw</button>
+        <div style="padding-left:170px ; color: rgb(255, 140, 0);font-size: large;font-weight: bold; padding-top: 20px;" id="datanew">
+
+        </div>
+    </div>
+    </div>
+    
+</div>
+</div>
+
+<footer class="bg-blue-400  ">
+    <div style="padding-left: 30px;">
+        <label for="">Sign up for our news letter
+        <input type="text" placeholder="send your thoughts ">
+        </label>
+        <button style="color: white;">Sign Up</button>
+    </div>
+    <div class="w-full h-25 mx-auto max-w-screen-xl p-4 md:flex md:items-center md:justify-between">
+      <span class="text-sm text-white sm:text-center ">© 2023 <a href="https://flowbite.com/" class="hover:underline">Flowbite™</a>. All Rights Reserved.
+    </span>
+    <ul class="flex flex-wrap items-center mt-3 text-sm font-medium text-white ">
+        <li>
+            <a href="#" class="hover:underline me-4 md:me-6">About</a>
+        </li>
+        <li>
+            <a href="#" class="hover:underline me-4 md:me-6">Privacy Policy</a>
+        </li>
+        <li>
+            <a href="#" class="hover:underline me-4 md:me-6">Licensing</a>
+        </li>
+        <li>
+            <a href="#" class="hover:underline">Contact</a>
+        </li>
+    </ul>
+    </div>
+</footer>
+
+</body>
+<script src="./bank.js"></script>
+</html>

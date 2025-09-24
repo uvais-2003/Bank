@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+</head>
+<style>
+
+    .container{
+        border: 10px ;
+        border-radius: 10px;
+        box-shadow: 0 8px 16px black;
+        text-align: center;
+        width: 400px;
+        height: 500px;
+        font-size:x-large;
+        background-color: rgb(218, 208, 208);
+        margin-top:  100px;
+        margin-left: 540px;
+        
+
+    }
+    button{
+        background-color: green;
+        border: 5px;
+        border-radius: 5px;
+        color: white;
+        width: 100px;
+        height:40px ;
+        font-size: medium;
+        font-weight: bold;
+        cursor: pointer;
+        margin-top: 10px;
+
+    }
+    button:hover{
+        background-color: rgba(8, 240, 8, 0.799);
+    }
+    a{
+        font-size: medium;
+        color: rgb(10, 97, 197);
+        text-decoration: none;
+
+    }
+    input{
+        border: 2px solid white;
+        border-radius: 10px;
+        box-shadow:2px 8px 10px rgb(176, 165, 165);
+        margin-bottom: 20px;
+        background: linear-gradient(to bottom,rgb(227, 213, 255),rgb(255, 231, 231));
+        height: 40px;
+        width: 280px;
+        font-size: large;
+    }
+</style>
+<body>
+    <div class="container">
+        <img src="https://bank-app-new-lc.netlify.app/images/bank.png" width="140px" alt="bank logo">
+        <h2 style="color: black;margin-top: -20px;">INDO BANK</h2>
+        <input type="text" id="uname" style="background-color: white;"  placeholder="Username"><br>
+        <input type="text" id="acnumber" style="background-color: white;"  placeholder="Account number"><br>
+        <input type="password" id="pswd" style="background-color: white;" placeholder="Password"><br>
+        <button onclick="register()">Register</button>
+        <P style="font-size: medium;"><a href="./login.html">Sign up</a></P>
+
+    </div>
+
+</body>
+<script src="./bank.js"></script>
+</html>
